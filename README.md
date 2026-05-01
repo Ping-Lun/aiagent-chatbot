@@ -20,4 +20,6 @@
 ---
 
 ### 測試成功截圖
-![LINE Bot 成功回覆與 Terminal 紀錄](screenshots/chat.png)
+<img width="1457" height="1131" alt="螢幕擷取畫面 2026-05-01 202437" src="https://github.com/user-attachments/assets/3097d0bd-306f-4181-ae80-2c893bb1b3fe" />
+<img width="340" height="50" alt="螢幕擷取畫面 2026-05-01 201740" src="https://github.com/user-attachments/assets/997c4752-87e7-4f96-a6de-a690a8fe6735" />
+
